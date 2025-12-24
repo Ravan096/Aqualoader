@@ -1,0 +1,123 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+<div class="container my-5">
+
+    <form asp-action="PlaceOrder" method="post">
+        <div class="row g-4">
+
+            <!-- LEFT COLUMN -->
+            <div class="col-md-7">
+
+                <!-- Shipping Address -->
+                <div class="card p-4 mb-4">
+                    <h5 class="mb-3">Shipping Address</h5>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <input  class="form-control" placeholder="Full Name" />
+                        </div>
+                        <div class="col-md-6">
+                            <input  class="form-control" placeholder="Address" />
+                        </div>
+                        <div class="col-md-6">
+                            <input  class="form-control" placeholder="City" />
+                        </div>
+                        <div class="col-md-3">
+                            <input  class="form-control" placeholder="Zip Code" />
+                        </div>
+                        <div class="col-md-3">
+                            <select class="form-select">
+                                <option>India</option>
+                                <option>USA</option>
+                                <option>UK</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payment Method -->
+                <div class="card p-4">
+                    <h5 class="mb-3">Payment Method</h5>
+
+                    <div class="d-flex gap-3 mb-3">
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="PaymentMethod" value="Card" checked>
+                            <label class="form-check-label">Credit Card</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="PaymentMethod" value="PayPal">
+                            <label class="form-check-label">PayPal</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="PaymentMethod" value="ApplePay">
+                            <label class="form-check-label">Apple Pay</label>
+                        </div>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <input class="form-control" placeholder="Card Number" />
+                        </div>
+                        <div class="col-md-3">
+                            <input class="form-control" placeholder="MM/YY" />
+                        </div>
+                        <div class="col-md-3">
+                            <input class="form-control" placeholder="CVV" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="col-md-5">
+
+                <div class="card p-4">
+                    <h5 class="mb-3">Order Summary</h5>
+
+                    @* @foreach (var item in Model.Items)
+                    { *@
+                        <div class="d-flex align-items-center mb-3">
+                        <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHNob2VzfGVufDB8fDB8fHww" width="50" class="me-3 rounded" />
+                            <div class="flex-grow-1">
+                                <strong>Test Product Name</strong>
+                            </div>
+                            <span>999</span>
+                        </div>
+                    @* } *@
+
+                    <hr />
+
+                    <div class="d-flex justify-content-between">
+                        <span>Subtotal</span>
+                        <strong>999</strong>
+                    </div>
+
+                    <div class="d-flex justify-content-between">
+                        <span>Shipping</span>
+                        <span class="text-success">Free</span>
+                    </div>
+
+                    <hr />
+
+                    <div class="d-flex justify-content-between fs-5">
+                        <strong>Total</strong>
+                        <strong>999</strong>
+                    </div>
+
+                    <button type="submit" class="btn btn-warning w-100 mt-4">
+                        Place Order
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </form>
+</div>
+

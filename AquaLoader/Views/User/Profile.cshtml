@@ -1,0 +1,122 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<div class="container py-5">
+    <div class="row">
+
+        <!-- SIDEBAR -->
+        <div class="col-md-3">
+            <div class="card shadow-sm">
+                <div class="card-body text-center">
+                    <img class="rounded-circle mb-2" src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb" height="80" width="80" alt="user@email.com">
+                    <h6 class="mb-0">Jane Doe</h6>
+                    <small class="text-muted">jane@example.com</small>
+                </div>
+
+                <div class="list-group list-group-flush">
+                    <a class="list-group-item list-group-item-action active"
+                       data-bs-toggle="tab" href="#profile">
+                        <i class="bi bi-person"></i> Edit Profile
+                    </a>
+
+                    <a class="list-group-item list-group-item-action"
+                       data-bs-toggle="tab" href="#orders">
+                        <i class="bi bi-bag"></i> Orders
+                    </a>
+
+                    <a class="list-group-item list-group-item-action"
+                       data-bs-toggle="tab" href="#wishlist">
+                        <i class="bi bi-heart"></i> Wishlist
+                    </a>
+
+                    <a class="list-group-item list-group-item-action"
+                       data-bs-toggle="tab" href="#address">
+                        <i class="bi bi-geo-alt"></i> Address Book
+                    </a>
+
+                    <a class="list-group-item list-group-item-action"
+                       data-bs-toggle="tab" href="#payment">
+                        <i class="bi bi-credit-card"></i> Payment Methods
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="col-md-9">
+            <div class="tab-content">
+
+                <!-- EDIT PROFILE -->
+                <div class="tab-pane fade show active" id="profile">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5>Edit Profile</h5>
+                            <input class="form-control mb-2" placeholder="Full Name">
+                            <input class="form-control mb-2" placeholder="Email">
+                            <button class="btn btn-primary">Save</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ORDERS -->
+                <div class="tab-pane fade" id="orders">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5>My Orders</h5>
+                            <table class="table">
+                                <tr>
+                                    <th>Order</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Total</th>
+                                </tr>
+                                <tr>
+                                    <td>#10234</td>
+                                    <td>Apr 15, 2024</td>
+                                    <td><span class="badge bg-success">Delivered</span></td>
+                                    <td>$109.99</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WISHLIST -->
+                <div class="tab-pane fade" id="wishlist">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5>Wishlist</h5>
+                            <p>No items in wishlist.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ADDRESS -->
+                <div class="tab-pane fade" id="address">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5>Address Book</h5>
+                            <p>Add your delivery addresses.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PAYMENT -->
+                <div class="tab-pane fade" id="payment">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5>Payment Methods</h5>
+                            <p>No saved cards.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
